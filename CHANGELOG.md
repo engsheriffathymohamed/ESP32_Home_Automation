@@ -43,5 +43,6 @@ First published version of the design.
 - Ray-traced 3D render of the board.
 - `README.md` and its Arabic version `README.ar.md`.
 - `CONTRIBUTING.md` and its Arabic version `CONTRIBUTING.ar.md`. Both ask for a changelog entry with each pull request, except small spelling fixes.
+- Pull request template in `.github/pull_request_template.md`, with a checklist that follows the steps of the contributing guide.
 - MIT licence.
 - This changelog and its Arabic version `CHANGELOG.ar.md`.
