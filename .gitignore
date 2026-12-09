@@ -1,0 +1,15 @@
+# KiCad temporary, backup and per-user files
+*.kicad_prl
+*.lck
+~*
+*-backups/
+_autosave-*
+*.bak
+*-bak
+fp-info-cache
+
+# The owner's own notes: kept on this PC, not published
+docs/ESP 32 Home Automation.txt
+
+# Netlists: generated from the schematic, and they record this PC's folder path
+*.net

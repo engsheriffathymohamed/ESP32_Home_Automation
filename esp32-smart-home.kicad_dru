@@ -1,0 +1,23 @@
+(version 1)
+
+# ESP32 SMART HOME V1.0 - isolation rules
+# Relay contact nets may carry mains. Every other net is low voltage (SELV side).
+# 8 mm covers reinforced insulation at 250 V up to pollution degree 3 (creepage 8.0 mm) and
+# the 3.0 mm clearance for 4 kV impulse. Design target, not a compliance statement.
+
+(rule "Relay contacts to low voltage"
+  (condition "A.NetClass == 'RELAY_CONTACTS' && B.NetClass != 'RELAY_CONTACTS'")
+  (constraint clearance (min 8.0mm)))
+
+(rule "Relay 1 contacts to the other relay channels"
+  (condition "A.NetName == '*RELAY1_*' && B.NetClass == 'RELAY_CONTACTS' && B.NetName != '*RELAY1_*'")
+  (constraint clearance (min 3.0mm)))
+(rule "Relay 2 contacts to the other relay channels"
+  (condition "A.NetName == '*RELAY2_*' && B.NetClass == 'RELAY_CONTACTS' && B.NetName != '*RELAY2_*'")
+  (constraint clearance (min 3.0mm)))
+(rule "Relay 3 contacts to the other relay channels"
+  (condition "A.NetName == '*RELAY3_*' && B.NetClass == 'RELAY_CONTACTS' && B.NetName != '*RELAY3_*'")
+  (constraint clearance (min 3.0mm)))
+(rule "Relay 4 contacts to the other relay channels"
+  (condition "A.NetName == '*RELAY4_*' && B.NetClass == 'RELAY_CONTACTS' && B.NetName != '*RELAY4_*'")
+  (constraint clearance (min 3.0mm)))
