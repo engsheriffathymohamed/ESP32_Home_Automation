@@ -42,7 +42,7 @@ First published version of the design.
 
 - Design report, supplier check, bill of materials and schematic PDF in `docs`.
 - Ray-traced 3D render of the board.
-- `README.md` and its Arabic version `README.ar.md`.
+- `README.md` and its Arabic version `README.ar.md`. The ordering checklist names each part that has no LCSC number, with its maker and part number, and notes that TP3 has no part chosen.
 - `CONTRIBUTING.md` and its Arabic version `CONTRIBUTING.ar.md`. Both ask for a changelog entry with each pull request, except small spelling fixes.
 - Pull request template in `.github/pull_request_template.md`, with a checklist that follows the steps of the contributing guide.
 - Issue templates for bug reports and feature requests in `.github/ISSUE_TEMPLATE`, with links on the new issue page to the contributing guides, the discussions page, the known open points and the design report.
