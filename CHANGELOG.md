@@ -1,0 +1,45 @@
+# Changelog
+
+Changes to the ESP32 Smart Home design and its documents, newest first.
+
+The version number is the board revision printed on the silkscreen. It goes up when the schematic or the board changes in a way that matters to someone building it: a different circuit, part, footprint, copper or outline. Changes to documents, and cosmetic changes to the board, are listed under the revision they belong to without raising it.
+
+Each entry that touches the board says whether the manufacturing files in `esp32-smart-home-manufacturing` were regenerated, so it is clear which Gerbers match which board file.
+
+## Unreleased
+
+Nothing yet.
+
+## V1.0
+
+### 2026-12-09
+
+First published version of the design.
+
+#### Hardware
+
+- Schematic on six sheets: top sheet, power, microcontroller, USB and UART, relays, inputs and sensors.
+- Two-layer board, 100 mm × 90 mm, 138 footprints, all assembled parts on the top side.
+- ESP32-WROOM-32E, CP2102N USB-to-UART bridge on USB-C with automatic boot and reset, four relay channels driven through a 74HCT125 buffer and a ULN2003A, four switch inputs, and connectors for a DHT22, a PIR sensor, a light sensor and an I2C OLED display.
+- Custom design rules in `esp32-smart-home.kicad_dru` keep relay contact copper at least 8 mm from low-voltage copper and 3 mm from the other relay channels.
+- Project footprints in `esp32-smart-home-parts.pretty` for the relay, the screw terminals and the USB-C connector. The USB-C footprint has its ground pads shortened by 0.06 mm to clear the locating holes.
+- Designer name added to the front silkscreen (commit `b017832`). No copper, part or outline changed, so the revision stays V1.0.
+
+#### Manufacturing files
+
+- Gerbers, drill file, placement file and assembly BOM generated from the board. The Gerbers and their zip were regenerated after the silkscreen change; the placement file and BOM were not affected by it. The files in the repository match the current board file.
+
+#### Checks
+
+- Electrical rules check: 0 errors, 0 warnings.
+- Design rules check with the custom isolation rules: 0 errors, 0 warnings, 0 unconnected items, schematic and board in agreement.
+- The open points that remain are listed under "Before ordering boards" in `README.md`.
+
+#### Documents
+
+- Design report, supplier check, bill of materials and schematic PDF in `docs`.
+- Ray-traced 3D render of the board.
+- `README.md` and its Arabic version `README.ar.md`.
+- `CONTRIBUTING.md` and its Arabic version `CONTRIBUTING.ar.md`.
+- MIT licence.
+- This changelog.

@@ -86,6 +86,7 @@ Four parts differ from the original brief, each for a stated reason: MOSFET driv
 | `docs/esp32-smart-home-bom.csv` | Bill of materials |
 | `docs/esp32-smart-home-schematic.pdf` | Schematic as a PDF |
 | `esp32-smart-home-manufacturing/` | Gerbers and drill file (also zipped), placement file, assembly BOM |
+| [`CHANGELOG.md`](CHANGELOG.md) | History of changes to the design and the documents |
 
 ## Checks done
 
