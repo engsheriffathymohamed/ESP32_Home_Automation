@@ -47,5 +47,6 @@ First published version of the design.
 - Issue templates for bug reports and feature requests in `.github/ISSUE_TEMPLATE`, with links on the new issue page to the contributing guides, the discussions page, the known open points and the design report.
 - Code owners file `.github/CODEOWNERS`, and a protection rule on the main branch: a pull request needs the designer's approving review before it can be merged.
 - GitHub Discussions turned on for questions and for showing built boards.
+- Security and safety policy in `SECURITY.md`: how to report a safety hazard or a security weakness in private.
 - MIT licence.
 - This changelog and its Arabic version `CHANGELOG.ar.md`.
