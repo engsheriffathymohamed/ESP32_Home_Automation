@@ -58,7 +58,7 @@ Every figure below is what a web search reported from the distributor's page on 
 - D4 green LED 19-217/GHC-YR1S2/3T: a JLCPCB page reported 0.
 - C1 (85 at LCSC) and J11 / J12 B3B-XH-A (440 at LCSC): enough for one board, low for a batch.
 - Not sold by LCSC: relay RT114005, PT terminals 1984617, fuse MF-MSMF110/16-2. DigiKey and Mouser were reported to stock all three.
-- No listing found by the search: SMBJ5.0A (Littelfuse), SS14-E3/61T, MMBT3904LT1G. These are common parts; look them up by hand.
+- No listing found by the search: SMBJ5.0A (Littelfuse), SS14-E3/61T, MMBT3904LT1G. These are common parts; look them up by hand. (On 2026-12-09 the listings for SMBJ5.0A and SS14-E3/61T were found: see the last section.)
 - TP3 has no part number. Keystone 5001 was reported to take a 1.0 mm hole, which is what the footprint has.
 - Relay: TE's own part number for RT114005 was reported as 1393239-7 (te.com product page).
 
@@ -118,7 +118,7 @@ Findings:
 - Out of stock when read: C242145 (C1, 470 uF), C72043 (D4, green LED), C72038 (D5, yellow LED). C604719 (U6, U7) showed 1 and two are needed.
 - Low when read: C500795 (U1) 45, C144394 (J11, J12) 30, C1591 (100 nF) 200.
 - Found by reading candidate numbers: C155176 is SN74AHCT125DR (U5), 1,135 in stock. C20526 is JSCJ's MMBT3904, not onsemi's MMBT3904LT1G. C238122 is Keystone 5001 (a candidate for TP3), 0 in stock.
-- LCSC's search could not be queried from here, so no number was found for SMBJ5.0A and SS14-E3/61T.
+- LCSC's search could not be queried from here, so no number was found for SMBJ5.0A and SS14-E3/61T. (Both were found later the same day through JLCPCB's parts search: see the last section.)
 
 ## Alternates for the parts LCSC is short of, read 2026-12-09
 
@@ -165,3 +165,21 @@ The listing was read from LCSC's own product data, where the part is named MMBT3
 ## TP3 marked do not populate, 2026-12-09
 
 At the user's request TP3 is marked do not populate in the schematic and on the board, and it is no longer in the placement file. No part number was chosen. Keystone 5001 (LCSC C238122, 0 in stock when read) remains a candidate for anyone who wants to fit the loop by hand.
+
+## LCSC numbers found for D1, D2 and D3, 2026-12-09
+
+At the user's request D1 now carries LCSC C83333 and D2 and D3 carry LCSC C47460, in the schematic, on the board and in the bills of materials, with `LCSC status` "verified on LCSC listing 2026-12-09". The parts did not change: these are the listings of the parts chosen from the start.
+
+| Reference | Part in the bill of materials | LCSC number | Package on the listing | Stock when read | Minimum order |
+|---|---|---|---|---|---|
+| D1 | Littelfuse SMBJ5.0A | C83333 | DO-214AA | 40,370 | 5 |
+| D2 D3 | Vishay SS14-E3/61T | C47460 | SMA (DO-214AC) | 44,514 | 3 |
+
+How they were found: LCSC's own search still could not be queried, so JLCPCB's parts search was used to find the numbers, and each number was then read from LCSC's own product data, which names the same maker and part number. JLCPCB lists both as extended parts (41,374 and 44,514 in its own stock when read). The datasheets LCSC links for the two listings were read and agree with the values this design uses; the figures are in section 8.14 of `design-verification.md`.
+
+Other listings seen the same day, not entered in the bill of materials:
+
+- For D2 and D3: MDD SS14, C2480, a JLCPCB basic part with 1,452,750 at LCSC, minimum order 50. Its datasheet was read: 0.55 V maximum at 1 A against Vishay's 0.50 V, 0.3 mA leakage at 40 V against 0.2 mA, surge 25 A against 40 A, same DO-214AC package. onsemi SS14, C83852, 72,795 in stock, 0.50 V at 1 A by its listing; its datasheet was not read.
+- For D1: Vishay SMBJ5.0A-E3/52, C61069, 63,580 in stock, 9.2 V clamp and 600 W by its listing; its datasheet was not read.
+
+Nine parts are now without an LCSC number, all of them parts LCSC does not sell: F1, J7 to J10 and K1 to K4. TP3 has no part chosen and is not populated.

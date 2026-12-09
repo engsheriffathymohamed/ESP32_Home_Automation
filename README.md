@@ -100,12 +100,10 @@ Four parts differ from the original brief, each for a stated reason: MOSFET driv
 These points are open and are described in the design report:
 
 - The placement file has not been checked in an assembler's preview. For JLCPCB, the ESP32 module and the USB-C connector are expected to need a rotation or position correction.
-- Twelve parts have no LCSC number, so an assembler that buys from LCSC will not fit them with the files as they are. Each one has a manufacturer part number in the BOM:
+- Nine parts have no LCSC number, so an assembler that buys from LCSC will not fit them with the files as they are. Each one has a manufacturer part number in the BOM:
   - Relays K1 to K4: `RT114005` from TE/Schrack. Not sold by LCSC.
   - Switch terminals J7 to J10: `1984617` from Phoenix Contact. Not sold by LCSC.
   - Fuse F1: `MF-MSMF110/16-2` from Bourns. Not sold by LCSC, which has only the 6 V version.
-  - Diode D1: `SMBJ5.0A` from Littelfuse. No LCSC listing found.
-  - Diodes D2 and D3: `SS14-E3/61T` from Vishay. No LCSC listing found.
   - DigiKey and Mouser were reported to stock the relays, the terminals and the fuse on 2026-12-09.
 - The ground test point TP3 is marked do not populate. No part is chosen for it, so it is left out of the assembly BOM and the placement file, and its hole stays empty. Keystone `5001` was reported to fit the 1.0 mm hole if you want to add a loop by hand.
 - Only the drill sizes and the USB-C connector were compared with JLCPCB's published limits. Track width, clearance, hole spacing and edge clearance were not.

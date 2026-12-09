@@ -3,8 +3,8 @@ C1,1,470uF 16V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,Rubycon,16ZLH470MEFC8X11.5
 "C2,C4,C10,C22",4,10uF,Capacitor_SMD:C_0805_2012Metric,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850
 "C3,C5,C7,C9,C12,C13,C14,C15,C16,C17,C18,C19,C20,C21",14,100nF,Capacitor_SMD:C_0603_1608Metric,Samsung Electro-Mechanics,CL10B104KB8NNNC,C1591
 C6,1,22uF,Capacitor_SMD:C_0805_2012Metric,Samsung Electro-Mechanics,CL21A226MAQNNNE,C45783
-D1,1,SMBJ5.0A,Diode_SMD:D_SMB,Littelfuse,SMBJ5.0A,
-"D2,D3",2,SS14,Diode_SMD:D_SMA,Vishay,SS14-E3/61T,
+D1,1,SMBJ5.0A,Diode_SMD:D_SMB,Littelfuse,SMBJ5.0A,C83333
+"D2,D3",2,SS14,Diode_SMD:D_SMA,Vishay,SS14-E3/61T,C47460
 D4,1,PWR green,LED_SMD:LED_0603_1608Metric,Hubei KENTO Electronic,KT-0603G,C12624
 F1,1,1.1A PTC,Fuse:Fuse_1812_4532Metric,Bourns,MF-MSMF110/16-2,
 J1,1,5V DC IN,"esp32-smart-home-parts:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Phoenix Contact,1715721,C480516

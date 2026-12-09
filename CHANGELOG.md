@@ -28,10 +28,11 @@ First published version of the design.
 - Designer name added to the front silkscreen (commit `b017832`). No copper, part or outline changed, so the revision stays V1.0.
 - Q2 and Q3, the transistors of the automatic boot and reset circuit, changed from onsemi MMBT3904LT1G to JSCJ MMBT3904 (LCSC C20526), which LCSC stocks. It is an equivalent part with the same footprint and pinout, compared datasheet against datasheet in section 8.12 of the design report, so the revision stays V1.0 and a board built with either part is the same board.
 - TP3, the ground test loop, marked do not populate in the schematic and on the board. No part was chosen for it; its hole, its connection to GND and its label stay. No copper or outline changed, so the revision stays V1.0.
+- LCSC numbers added for D1 (C83333) and for D2 and D3 (C47460), in the schematic and on the board. The parts are the ones chosen from the start, Littelfuse SMBJ5.0A and Vishay SS14-E3/61T, which LCSC lists and stocks; the earlier check had not found the listings. Only the LCSC fields were added, so the revision stays V1.0 (section 8.14 of the design report).
 
 #### Manufacturing files
 
-- Gerbers, drill file, placement file and assembly BOM generated from the board. The Gerbers and their zip were regenerated after the silkscreen change; the placement file and BOM were not affected by it. The files in the repository match the current board file. After the change to Q2 and Q3 the assembly BOM was updated; the Gerbers, drill file and placement file were regenerated, compared and found unchanged. After TP3 was marked do not populate it was removed from the placement file, which now holds 120 parts; the Gerbers and drill file were again unchanged.
+- Gerbers, drill file, placement file and assembly BOM generated from the board. The Gerbers and their zip were regenerated after the silkscreen change; the placement file and BOM were not affected by it. The files in the repository match the current board file. After the change to Q2 and Q3 the assembly BOM was updated; the Gerbers, drill file and placement file were regenerated, compared and found unchanged. After TP3 was marked do not populate it was removed from the placement file, which now holds 120 parts; the Gerbers and drill file were again unchanged. After the LCSC numbers for D1, D2 and D3 were added the assembly BOM was updated with them; the Gerbers and drill file were regenerated, compared and found unchanged.
 
 #### Checks
 
@@ -44,7 +45,7 @@ First published version of the design.
 
 - Design report, supplier check, bill of materials and schematic PDF in `docs`. The two BOM files there have a DNP column, and the PDF was regenerated to show TP3 crossed out.
 - Ray-traced 3D render of the board.
-- `README.md` and its Arabic version `README.ar.md`. The ordering checklist names each part that has no LCSC number (twelve after the change to Q2 and Q3), with its maker and part number, and notes that TP3 is not populated.
+- `README.md` and its Arabic version `README.ar.md`. The ordering checklist names each part that has no LCSC number (nine, after the change to Q2 and Q3 and after LCSC numbers were found for D1, D2 and D3), with its maker and part number, and notes that TP3 is not populated.
 - `CONTRIBUTING.md` and its Arabic version `CONTRIBUTING.ar.md`. Both ask for a changelog entry with each pull request, except small spelling fixes.
 - Pull request template in `.github/pull_request_template.md`, with a checklist that follows the steps of the contributing guide.
 - Issue templates for bug reports and feature requests in `.github/ISSUE_TEMPLATE`, with links on the new issue page to the contributing guides, the discussions page, the known open points and the design report.
