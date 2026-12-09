@@ -32,7 +32,8 @@ For a change to parts or footprints, a link to the manufacturer's datasheet is t
    - PCB editor: Inspect → Design Rules Checker, with "Test for parity between PCB and schematic" ticked.
 
    The project currently passes both with 0 errors and 0 warnings. Please keep it that way, or explain in the pull request why a finding should be accepted.
-6. Describe the change in the pull request: what you changed, why, and what you checked. Add a before and after screenshot for anything visible on the schematic or the board.
+6. Add a line to `CHANGELOG.md` under **Unreleased** saying in one sentence what changed. For a change to the board, say whether you regenerated the manufacturing files. Add the same line in Arabic to `CHANGELOG.ar.md` under the matching heading, or note in the pull request that the Arabic entry still needs adding.
+7. Describe the change in the pull request: what you changed, why, and what you checked. Add a before and after screenshot for anything visible on the schematic or the board.
 
 ### Rules for this board
 

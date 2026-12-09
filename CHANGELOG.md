@@ -42,6 +42,6 @@ First published version of the design.
 - Design report, supplier check, bill of materials and schematic PDF in `docs`.
 - Ray-traced 3D render of the board.
 - `README.md` and its Arabic version `README.ar.md`.
-- `CONTRIBUTING.md` and its Arabic version `CONTRIBUTING.ar.md`.
+- `CONTRIBUTING.md` and its Arabic version `CONTRIBUTING.ar.md`. Both ask for a changelog entry with each pull request.
 - MIT licence.
 - This changelog and its Arabic version `CHANGELOG.ar.md`.
