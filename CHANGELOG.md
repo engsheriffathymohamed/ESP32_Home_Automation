@@ -26,10 +26,11 @@ First published version of the design.
 - Custom design rules in `esp32-smart-home.kicad_dru` keep relay contact copper at least 8 mm from low-voltage copper and 3 mm from the other relay channels.
 - Project footprints in `esp32-smart-home-parts.pretty` for the relay, the screw terminals and the USB-C connector. The USB-C footprint has its ground pads shortened by 0.06 mm to clear the locating holes.
 - Designer name added to the front silkscreen (commit `b017832`). No copper, part or outline changed, so the revision stays V1.0.
+- Q2 and Q3, the transistors of the automatic boot and reset circuit, changed from onsemi MMBT3904LT1G to JSCJ MMBT3904 (LCSC C20526), which LCSC stocks. It is an equivalent part with the same footprint and pinout, compared datasheet against datasheet in section 8.12 of the design report, so the revision stays V1.0 and a board built with either part is the same board.
 
 #### Manufacturing files
 
-- Gerbers, drill file, placement file and assembly BOM generated from the board. The Gerbers and their zip were regenerated after the silkscreen change; the placement file and BOM were not affected by it. The files in the repository match the current board file.
+- Gerbers, drill file, placement file and assembly BOM generated from the board. The Gerbers and their zip were regenerated after the silkscreen change; the placement file and BOM were not affected by it. The files in the repository match the current board file. After the change to Q2 and Q3 the assembly BOM was updated; the Gerbers, drill file and placement file were regenerated, compared and found unchanged.
 
 #### Checks
 
@@ -42,7 +43,7 @@ First published version of the design.
 
 - Design report, supplier check, bill of materials and schematic PDF in `docs`.
 - Ray-traced 3D render of the board.
-- `README.md` and its Arabic version `README.ar.md`. The ordering checklist names each part that has no LCSC number, with its maker and part number, and notes that TP3 has no part chosen.
+- `README.md` and its Arabic version `README.ar.md`. The ordering checklist names each part that has no LCSC number (twelve after the change to Q2 and Q3), with its maker and part number, and notes that TP3 has no part chosen.
 - `CONTRIBUTING.md` and its Arabic version `CONTRIBUTING.ar.md`. Both ask for a changelog entry with each pull request, except small spelling fixes.
 - Pull request template in `.github/pull_request_template.md`, with a checklist that follows the steps of the contributing guide.
 - Issue templates for bug reports and feature requests in `.github/ISSUE_TEMPLATE`, with links on the new issue page to the contributing guides, the discussions page, the known open points and the design report.

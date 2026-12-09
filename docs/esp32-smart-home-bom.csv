@@ -29,7 +29,7 @@
 "J14","OLED I2C","Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical","1","JST","B4B-XH-A(LF)(SN)","C144395","verified on LCSC listing 2026-12-09","JST XH header 4-pos 2.5 mm, top entry"
 "K1,K2,K3,K4","RT114005","esp32-smart-home-parts:Relay_SPDT_TE_RT1_FormC_RM3.5mm","4","TE Connectivity / Schrack","RT114005","","","Power relay 1 CO 12 A 250 VAC, 5 VDC coil 62 Ohm 400 mW, coil-contact 5 kV, 10 mm creepage, reinforced insulation"
 "Q1","AO3401A","Package_TO_SOT_SMD:SOT-23","1","Alpha & Omega Semiconductor","AO3401A","C15127","","P-MOSFET -30 V, -4 A, 60 mOhm max @ -4.5 V; reverse polarity protection"
-"Q2,Q3","MMBT3904","Package_TO_SOT_SMD:SOT-23","2","onsemi","MMBT3904LT1G","","","NPN 40 V 200 mA SOT-23 (1 B, 2 E, 3 C)"
+"Q2,Q3","MMBT3904","Package_TO_SOT_SMD:SOT-23","2","JSCJ","MMBT3904","C20526","verified on LCSC listing 2026-12-09","NPN 40 V 200 mA SOT-23 (1 B, 2 E, 3 C)"
 "Q4,Q5,Q6,Q7","AO3400A","Package_TO_SOT_SMD:SOT-23","4","Alpha & Omega Semiconductor","AO3400A","C20917","","N-MOSFET 30 V 5.7 A, 32 mOhm max @ 4.5 V, VGS(th) 0.65-1.45 V, SOT-23"
 "R1,R41,R48,R49","4k7","Resistor_SMD:R_0603_1608Metric","4","Yageo","RC0603FR-074K7L","C99782","verified on LCSC listing 2026-12-09","Resistor 4k7 1% 0.1W 0603"
 "R2,R13,R36,R37,R38,R39,R42,R47","1k","Resistor_SMD:R_0603_1608Metric","8","Yageo","RC0603FR-071KL","C22548","verified on LCSC listing 2026-12-09","Resistor 1k 1% 0.1W 0603"

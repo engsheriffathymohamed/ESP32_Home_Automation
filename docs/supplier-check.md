@@ -88,6 +88,7 @@ Each LCSC number in the bill of materials was looked up in LCSC's own product da
 | C158012 | J13 | 1 | B2B-XH-A(LF)(SN) | B2B-XH-A(LF)(SN) | JST | yes | 343,020 | 20 |
 | C144395 | J14 | 1 | B4B-XH-A(LF)(SN) | B4B-XH-A(LF)(SN) | JST | yes | 434,250 | 10 |
 | C15127 | Q1 | 1 | AO3401A | AO3401A | AOS | yes | 318,440 | 5 |
+| C20526 | Q2,Q3 | 2 | MMBT3904 | MMBT3904(RANGE:100-300) | JSCJ | yes | 3,103,350 | 50 |
 | C20917 | Q4,Q5,Q6,Q7 | 4 | AO3400A | AO3400A | AOS | yes | 345,400 | 5 |
 | C99782 | R1,R41,R48,R49 | 4 | RC0603FR-074K7L | RC0603FR-074K7L | YAGEO | yes | 8,480,000 | 100 |
 | C22548 | R2,R13,R36,R37,R38,R39,R42 | 8 | RC0603FR-071KL | RC0603FR-071KL | YAGEO | yes | 9,969,100 | 100 |
@@ -151,3 +152,12 @@ At the user's request the first-choice alternates above are now the parts named 
 
 Only the fields Manufacturer, MPN and LCSC changed, with D4's description (forward voltage) and the datasheet link of U6 / U7. Footprints, nets and routing are unchanged. C12624 read 41,300 earlier the same day and 480,800 when read again; take the figure on the listing when ordering. The second choices and the parts replaced are listed beside each line in `esp32-smart-home-bom-with-alternates.csv`. The tables further up this file record the parts as they were before this change.
 
+## Q2 and Q3 changed to JSCJ MMBT3904, 2026-12-09
+
+At the user's request Q2 and Q3, the transistors of the automatic boot and reset circuit, are now JSCJ MMBT3904 (LCSC C20526) in the schematic, on the board and in the bills of materials. No LCSC listing was found for the part chosen first, onsemi MMBT3904LT1G.
+
+| Reference | Was | Is now | LCSC number | Stock when read | Minimum order |
+|---|---|---|---|---|---|
+| Q2 Q3 | onsemi MMBT3904LT1G (no LCSC listing found) | JSCJ MMBT3904 | C20526 | 3,103,350 | 50 |
+
+The listing was read from LCSC's own product data, where the part is named MMBT3904(RANGE:100-300), maker JSCJ, package SOT-23. Both makers' datasheets were read: JSCJ's Rev. 2.1 as linked by LCSC, and onsemi's MMBT3904LT1/D Rev. 15. The comparison and the limits of it are in section 8.12 of `design-verification.md`. Only the fields Manufacturer, MPN, LCSC, LCSC_Status and Datasheet changed; footprint, nets and routing are unchanged.
