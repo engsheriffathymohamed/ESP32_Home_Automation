@@ -1,0 +1,11 @@
+# Code owners for ESP32 Smart Home.
+#
+# GitHub asks the owner named here to review every pull request that changes
+# a matching file. The last matching line wins.
+#
+# This file only requests the review. To make the review REQUIRED before a
+# merge, the branch rule "Require review from Code Owners" must also be turned
+# on for the main branch in the repository settings.
+
+# Everything in the repository
+*    @engsheriffathymohamed
