@@ -36,6 +36,7 @@ First published version of the design.
 - Electrical rules check: 0 errors, 0 warnings.
 - Design rules check with the custom isolation rules: 0 errors, 0 warnings, 0 unconnected items, schematic and board in agreement.
 - The open points that remain are listed under "Before ordering boards" in `README.md`.
+- Both checks now also run automatically on GitHub for every pull request and every push to the main branch (workflow `.github/workflows/kicad-checks.yml`, KiCad 10.0.8).
 
 #### Documents
 
