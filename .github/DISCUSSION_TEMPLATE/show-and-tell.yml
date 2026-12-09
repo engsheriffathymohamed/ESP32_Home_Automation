@@ -1,0 +1,122 @@
+# Form shown when someone starts a discussion in the "Show and tell" category.
+# The file name must stay the same as the category's address name: show-and-tell.
+
+title: "Build: "
+body:
+  - type: "markdown"
+    attributes:
+      value: |
+        Thank you for building the board and sharing the result. Built boards are how this design gets tested, so every report helps, including one where something did not work.
+
+        You may write in English or Arabic.
+
+        **Safety:** the board has not been tested against any product safety standard. Do the first tests with low-voltage loads only. Before you post photos, check that they show nothing private, such as a Wi-Fi password or an address.
+
+  - type: "input"
+    id: "revision"
+    attributes:
+      label: "Board revision"
+      description: "The revision printed on the silkscreen."
+      placeholder: "V1.0"
+    validations:
+      required: true
+
+  - type: "input"
+    id: "files-version"
+    attributes:
+      label: "Files you built from"
+      description: "The commit, or the date you downloaded the files."
+    validations:
+      required: false
+
+  - type: "input"
+    id: "board-maker"
+    attributes:
+      label: "Who made the bare board"
+      placeholder: "For example JLCPCB, PCBWay, or made at home"
+    validations:
+      required: false
+
+  - type: "dropdown"
+    id: "assembly"
+    attributes:
+      label: "How it was assembled"
+      options:
+        - "Soldered by hand"
+        - "Assembled by the board maker"
+        - "Partly by the board maker, partly by hand"
+    validations:
+      required: true
+
+  - type: "dropdown"
+    id: "result"
+    attributes:
+      label: "Result so far"
+      options:
+        - "Works as designed"
+        - "Works after changes"
+        - "Partly works"
+        - "Does not work yet"
+        - "Assembled but not powered yet"
+    validations:
+      required: true
+
+  - type: "checkboxes"
+    id: "tested"
+    attributes:
+      label: "What you have tested"
+      description: "Tick only what you tested and found working."
+      options:
+        - label: "3.3 V supply from the 5 V input"
+        - label: "Programming over USB-C, with automatic boot and reset"
+        - label: "Wi-Fi connection"
+        - label: "All four relays switching"
+        - label: "The four switch inputs"
+        - label: "DHT22 temperature and humidity sensor"
+        - label: "PIR motion sensor"
+        - label: "Light sensor"
+        - label: "OLED display"
+
+  - type: "dropdown"
+    id: "relay-loads"
+    attributes:
+      label: "Loads switched by the relays in your tests"
+      description: "This helps others judge how far the relay side has been tried. It is not a recommendation to connect mains."
+      options:
+        - "No load connected"
+        - "Low-voltage loads only"
+        - "Mains-voltage loads"
+    validations:
+      required: true
+
+  - type: "input"
+    id: "firmware"
+    attributes:
+      label: "Firmware"
+      placeholder: "For example ESPHome, Arduino or ESP-IDF, with the version"
+    validations:
+      required: false
+
+  - type: "textarea"
+    id: "changes"
+    attributes:
+      label: "Changes you made"
+      description: "Parts you substituted, values you changed, wires or cuts you added."
+    validations:
+      required: false
+
+  - type: "textarea"
+    id: "problems"
+    attributes:
+      label: "Problems you found"
+      description: "What went wrong and how you worked around it. For a mistake in the design, please also open an issue so it gets fixed. For a safety hazard, report it privately as SECURITY.md describes."
+    validations:
+      required: false
+
+  - type: "textarea"
+    id: "photos"
+    attributes:
+      label: "Photos and notes"
+      description: "Drag photos here. A clear photo of each side of the board is the most useful."
+    validations:
+      required: true
