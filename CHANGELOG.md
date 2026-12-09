@@ -46,5 +46,6 @@ First published version of the design.
 - Pull request template in `.github/pull_request_template.md`, with a checklist that follows the steps of the contributing guide.
 - Issue templates for bug reports and feature requests in `.github/ISSUE_TEMPLATE`, with links on the new issue page to the contributing guides, the discussions page, the known open points and the design report.
 - Code owners file `.github/CODEOWNERS`, and a protection rule on the main branch: a pull request needs the designer's approving review before it can be merged.
+- GitHub Discussions turned on for questions and for showing built boards.
 - MIT licence.
 - This changelog and its Arabic version `CHANGELOG.ar.md`.
