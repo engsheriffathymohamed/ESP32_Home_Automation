@@ -51,5 +51,6 @@ First published version of the design.
 - Code owners file `.github/CODEOWNERS`, and a protection rule on the main branch: a pull request needs the designer's approving review and a passing "ERC and DRC" check before it can be merged.
 - GitHub Discussions turned on for questions and for showing built boards, and linked from both READMEs. The "Show and tell" category has a form for reporting a built board, and the "Q&A" category has one for questions and for troubleshooting a board, both in `.github/DISCUSSION_TEMPLATE`. The contributing guides point to both forms.
 - Security and safety policy in `SECURITY.md`: how to report a safety hazard or a security weakness in private.
+- Project log for the day in `docs/project-log/2026-12-09.md`.
 - MIT licence.
 - This changelog and its Arabic version `CHANGELOG.ar.md`.
