@@ -1,0 +1,18 @@
+# Settings for the "New issue" page.
+# The links below are shown under the bug report and feature request templates.
+
+blank_issues_enabled: true
+
+contact_links:
+  - name: "Contributing guide"
+    url: "https://github.com/engsheriffathymohamed/ESP32_Home_Automation/blob/main/CONTRIBUTING.md"
+    about: "How to report a problem or send a change. Please read this first."
+  - name: "دليل المساهمة بالعربية"
+    url: "https://github.com/engsheriffathymohamed/ESP32_Home_Automation/blob/main/CONTRIBUTING.ar.md"
+    about: "طريقة الإبلاغ عن مشكلة أو إرسال تعديل. يمكنك كتابة البلاغ بالعربية."
+  - name: "Known open points"
+    url: "https://github.com/engsheriffathymohamed/ESP32_Home_Automation/blob/main/README.md#before-ordering-boards"
+    about: "Points that are already known and not yet resolved. Check here before reporting."
+  - name: "Design report"
+    url: "https://github.com/engsheriffathymohamed/ESP32_Home_Automation/blob/main/docs/design-verification.md"
+    about: "The calculations and checks behind the design, and what was not verified."
