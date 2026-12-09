@@ -110,6 +110,8 @@ These points are open and are described in the design report:
 
 Suggestions and corrections are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a problem or send a change.
 
+For a question, an idea you want to talk over first, or to show a board you built, use [Discussions](https://github.com/engsheriffathymohamed/ESP32_Home_Automation/discussions).
+
 ## Licence
 
 The design is released under the MIT licence; see `LICENSE`.

@@ -109,6 +109,8 @@
 
 نرحّب بالاقتراحات والتصحيحات. طريقة الإبلاغ عن مشكلة أو إرسال تعديل مشروحة في الملف [CONTRIBUTING.ar.md](CONTRIBUTING.ar.md).
 
+للأسئلة، أو لمناقشة فكرة قبل اقتراحها، أو لعرض لوحة صنعتها، استخدم [صفحة النقاشات](https://github.com/engsheriffathymohamed/ESP32_Home_Automation/discussions).
+
 ## الترخيص
 
 التصميم منشور بموجب ترخيص MIT؛ راجع الملف `LICENSE`.
