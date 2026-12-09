@@ -44,5 +44,6 @@ First published version of the design.
 - `README.md` and its Arabic version `README.ar.md`.
 - `CONTRIBUTING.md` and its Arabic version `CONTRIBUTING.ar.md`. Both ask for a changelog entry with each pull request, except small spelling fixes.
 - Pull request template in `.github/pull_request_template.md`, with a checklist that follows the steps of the contributing guide.
+- Issue templates for bug reports and feature requests in `.github/ISSUE_TEMPLATE`.
 - MIT licence.
 - This changelog and its Arabic version `CHANGELOG.ar.md`.
