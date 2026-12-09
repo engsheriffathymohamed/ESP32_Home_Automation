@@ -161,3 +161,7 @@ At the user's request Q2 and Q3, the transistors of the automatic boot and reset
 | Q2 Q3 | onsemi MMBT3904LT1G (no LCSC listing found) | JSCJ MMBT3904 | C20526 | 3,103,350 | 50 |
 
 The listing was read from LCSC's own product data, where the part is named MMBT3904(RANGE:100-300), maker JSCJ, package SOT-23. Both makers' datasheets were read: JSCJ's Rev. 2.1 as linked by LCSC, and onsemi's MMBT3904LT1/D Rev. 15. The comparison and the limits of it are in section 8.12 of `design-verification.md`. Only the fields Manufacturer, MPN, LCSC, LCSC_Status and Datasheet changed; footprint, nets and routing are unchanged.
+
+## TP3 marked do not populate, 2026-12-09
+
+At the user's request TP3 is marked do not populate in the schematic and on the board, and it is no longer in the placement file. No part number was chosen. Keystone 5001 (LCSC C238122, 0 in stock when read) remains a candidate for anyone who wants to fit the loop by hand.

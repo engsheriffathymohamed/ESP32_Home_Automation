@@ -27,10 +27,11 @@ First published version of the design.
 - Project footprints in `esp32-smart-home-parts.pretty` for the relay, the screw terminals and the USB-C connector. The USB-C footprint has its ground pads shortened by 0.06 mm to clear the locating holes.
 - Designer name added to the front silkscreen (commit `b017832`). No copper, part or outline changed, so the revision stays V1.0.
 - Q2 and Q3, the transistors of the automatic boot and reset circuit, changed from onsemi MMBT3904LT1G to JSCJ MMBT3904 (LCSC C20526), which LCSC stocks. It is an equivalent part with the same footprint and pinout, compared datasheet against datasheet in section 8.12 of the design report, so the revision stays V1.0 and a board built with either part is the same board.
+- TP3, the ground test loop, marked do not populate in the schematic and on the board. No part was chosen for it; its hole, its connection to GND and its label stay. No copper or outline changed, so the revision stays V1.0.
 
 #### Manufacturing files
 
-- Gerbers, drill file, placement file and assembly BOM generated from the board. The Gerbers and their zip were regenerated after the silkscreen change; the placement file and BOM were not affected by it. The files in the repository match the current board file. After the change to Q2 and Q3 the assembly BOM was updated; the Gerbers, drill file and placement file were regenerated, compared and found unchanged.
+- Gerbers, drill file, placement file and assembly BOM generated from the board. The Gerbers and their zip were regenerated after the silkscreen change; the placement file and BOM were not affected by it. The files in the repository match the current board file. After the change to Q2 and Q3 the assembly BOM was updated; the Gerbers, drill file and placement file were regenerated, compared and found unchanged. After TP3 was marked do not populate it was removed from the placement file, which now holds 120 parts; the Gerbers and drill file were again unchanged.
 
 #### Checks
 
@@ -41,9 +42,9 @@ First published version of the design.
 
 #### Documents
 
-- Design report, supplier check, bill of materials and schematic PDF in `docs`.
+- Design report, supplier check, bill of materials and schematic PDF in `docs`. The two BOM files there have a DNP column, and the PDF was regenerated to show TP3 crossed out.
 - Ray-traced 3D render of the board.
-- `README.md` and its Arabic version `README.ar.md`. The ordering checklist names each part that has no LCSC number (twelve after the change to Q2 and Q3), with its maker and part number, and notes that TP3 has no part chosen.
+- `README.md` and its Arabic version `README.ar.md`. The ordering checklist names each part that has no LCSC number (twelve after the change to Q2 and Q3), with its maker and part number, and notes that TP3 is not populated.
 - `CONTRIBUTING.md` and its Arabic version `CONTRIBUTING.ar.md`. Both ask for a changelog entry with each pull request, except small spelling fixes.
 - Pull request template in `.github/pull_request_template.md`, with a checklist that follows the steps of the contributing guide.
 - Issue templates for bug reports and feature requests in `.github/ISSUE_TEMPLATE`, with links on the new issue page to the contributing guides, the discussions page, the known open points and the design report.

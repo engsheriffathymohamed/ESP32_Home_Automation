@@ -55,7 +55,7 @@ The relays stay off during power-up, reset and programming: each relay input has
 | Contact current | About 8 A continuous per channel, limited by the board copper (calculated) |
 | Relay drive | ESP32 → 74AHCT125 buffer → AO3400A MOSFET with flyback diode |
 | Isolation | At least 8 mm between relay contact copper and all low-voltage copper; 3 mm between channels (design target) |
-| Parts | 138 footprints, 121 parts to buy on 53 BOM lines |
+| Parts | 138 footprints, 120 parts to fit on 52 BOM lines; the ground test loop TP3 is not populated |
 
 Four parts differ from the original brief, each for a stated reason: MOSFET drivers instead of a ULN2003A, a 74AHCT125 instead of a 74HCT125, the RT114005 relay instead of the SRD-05VDC-SL-C, and the AP7361C-33E instead of the AP2112K-3.3. The reasons and the calculations are in the design report.
 
@@ -107,7 +107,7 @@ These points are open and are described in the design report:
   - Diode D1: `SMBJ5.0A` from Littelfuse. No LCSC listing found.
   - Diodes D2 and D3: `SS14-E3/61T` from Vishay. No LCSC listing found.
   - DigiKey and Mouser were reported to stock the relays, the terminals and the fuse on 2026-12-09.
-- The ground test point TP3 has no part chosen and is not in the assembly BOM, so it will be left unfitted. Keystone `5001` was reported to fit its 1.0 mm hole.
+- The ground test point TP3 is marked do not populate. No part is chosen for it, so it is left out of the assembly BOM and the placement file, and its hole stays empty. Keystone `5001` was reported to fit the 1.0 mm hole if you want to add a loop by hand.
 - Only the drill sizes and the USB-C connector were compared with JLCPCB's published limits. Track width, clearance, hole spacing and edge clearance were not.
 - The regulator pinout and the CP2102N exposed pad were taken from reported datasheet values and should be confirmed against the datasheets.
 - The USB-C connector stands 0.5 mm proud of the board edge; its maker draws it flush.
