@@ -1,3 +1,5 @@
+**English** | [العربية](CONTRIBUTING.ar.md)
+
 # Contributing to ESP32 Smart Home
 
 Suggestions, corrections and improvements are welcome. This is a hardware design, so a change to the schematic or the board can affect safety and manufacturing. The steps below keep changes easy to review.
@@ -51,7 +53,7 @@ You do not need to regenerate the files in `esp32-smart-home-manufacturing` or t
 
 ## Documentation and translations
 
-Corrections to `README.md`, `README.ar.md` and the files in `docs` are welcome as ordinary pull requests. When you change one of the two README files, please update the other so the English and Arabic versions say the same thing, or note in the pull request that the other still needs updating.
+Corrections to `README.md`, `README.ar.md`, `CONTRIBUTING.md`, `CONTRIBUTING.ar.md` and the files in `docs` are welcome as ordinary pull requests. When you change a file that exists in both languages, please update the other version so the English and Arabic say the same thing, or note in the pull request that the other still needs updating.
 
 ## Licence of contributions
 
