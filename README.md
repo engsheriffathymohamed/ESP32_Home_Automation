@@ -1,3 +1,5 @@
+**English** | [العربية](README.ar.md)
+
 # ESP32 Smart Home V1.0
 
 A four-channel relay controller for home automation, built around the ESP32-WROOM-32E. This repository holds the complete KiCad 10 project: schematic, two-layer PCB, bill of materials, design report and manufacturing files.
