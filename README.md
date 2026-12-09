@@ -105,6 +105,10 @@ These points are open and are described in the design report:
 - The USB-C connector stands 0.5 mm proud of the board edge; its maker draws it flush.
 - Stock figures change daily.
 
+## Contributing
+
+Suggestions and corrections are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a problem or send a change.
+
 ## Licence
 
 The design is released under the MIT licence; see `LICENSE`.
