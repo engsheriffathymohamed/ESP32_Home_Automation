@@ -9,8 +9,11 @@ Suggestions, corrections and improvements are welcome. This is a hardware design
 - **Report a problem.** A wrong pin, a part that does not fit its footprint, a mistake in the documents, or a result from a board you built.
 - **Suggest an improvement.** A feature, a better part, a clearer label or a layout change.
 - **Fix something yourself** and send it as a pull request.
+- **Ask a question, or get help with a board.** Start a discussion in [Q&A](https://github.com/engsheriffathymohamed/ESP32_Home_Automation/discussions/new?category=q-a). Its form covers a plain question, and also a board that is not behaving as expected when you are not sure whether the cause is the design or your build. To show a board you built, use [Show and tell](https://github.com/engsheriffathymohamed/ESP32_Home_Automation/discussions/new?category=show-and-tell).
 
 ## Reporting a problem or suggesting a change
+
+Not sure yet that the problem is in the design? Ask in [Q&A](https://github.com/engsheriffathymohamed/ESP32_Home_Automation/discussions/new?category=q-a) first; a mistake that is confirmed there then gets an issue.
 
 Open an issue on the repository's **Issues** tab. Check first that the same point is not already open. In the issue, please give:
 
