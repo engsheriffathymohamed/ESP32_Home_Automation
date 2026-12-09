@@ -3,9 +3,9 @@
 # GitHub asks the owner named here to review every pull request that changes
 # a matching file. The last matching line wins.
 #
-# This file only requests the review. To make the review REQUIRED before a
-# merge, the branch rule "Require review from Code Owners" must also be turned
-# on for the main branch in the repository settings.
+# The main branch has a protection rule with "Require review from Code Owners"
+# turned on, so a pull request cannot be merged until the owner approves it.
+# Without that rule this file would only request the review.
 
 # Everything in the repository
 *    @engsheriffathymohamed
