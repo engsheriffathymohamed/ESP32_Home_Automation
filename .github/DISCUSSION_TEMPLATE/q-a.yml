@@ -1,0 +1,93 @@
+# Form shown when someone starts a discussion in the "Q&A" category.
+# The file name must stay the same as the category's address name: q-a.
+#
+# It serves both plain questions and boards that do not work as expected, so only
+# the first two fields are required. Confirmed design mistakes belong in Issues.
+
+body:
+  - type: "markdown"
+    attributes:
+      value: |
+        Use this for a question about the design, or for a board that is not behaving as expected when you are not sure whether the cause is the design or your build. Fill in what applies and leave the rest empty. You may write in English or Arabic.
+
+        If you already know it is a mistake in the design or the documents, [open an issue](https://github.com/engsheriffathymohamed/ESP32_Home_Automation/issues/new/choose) instead. For a safety hazard, report it privately, as [SECURITY.md](https://github.com/engsheriffathymohamed/ESP32_Home_Automation/blob/main/SECURITY.md) describes.
+
+        **Safety:** do not measure or work on the board while mains voltage is connected to the relay terminals.
+
+  - type: "dropdown"
+    id: "kind"
+    attributes:
+      label: "What is this about"
+      options:
+        - "A question about the design or the documents"
+        - "A board I built is not working as expected"
+        - "Something else"
+    validations:
+      required: true
+
+  - type: "textarea"
+    id: "question"
+    attributes:
+      label: "Your question or problem"
+      description: "What you want to know, or what happens and what you expected instead."
+    validations:
+      required: true
+
+  - type: "input"
+    id: "revision"
+    attributes:
+      label: "Board revision"
+      description: "For a built board: the revision printed on the silkscreen."
+      placeholder: "V1.0"
+    validations:
+      required: false
+
+  - type: "dropdown"
+    id: "area"
+    attributes:
+      label: "Part of the board involved"
+      description: "Choose all that apply."
+      multiple: true
+      options:
+        - "Power input and 3.3 V supply"
+        - "ESP32 module, boot and reset"
+        - "USB-C and programming"
+        - "Relays and relay drivers"
+        - "Switch inputs"
+        - "Sensors and OLED display"
+        - "Wi-Fi or Bluetooth"
+        - "Not sure"
+    validations:
+      required: false
+
+  - type: "textarea"
+    id: "measurements"
+    attributes:
+      label: "What you measured or tried"
+      description: "Voltages and where you measured them (for example at the 5 V and 3.3 V test points), what the status LEDs show, and what you have already tried."
+    validations:
+      required: false
+
+  - type: "textarea"
+    id: "changes"
+    attributes:
+      label: "Changes from the published design"
+      description: "Parts you substituted, values you changed, or anything assembled differently."
+    validations:
+      required: false
+
+  - type: "input"
+    id: "firmware"
+    attributes:
+      label: "Firmware"
+      placeholder: "For example ESPHome, Arduino or ESP-IDF, with the version"
+    validations:
+      required: false
+
+  - type: "textarea"
+    id: "photos"
+    attributes:
+      label: "Photos, logs or screenshots"
+      description: "Drag files here. Check first that they show nothing private, such as a Wi-Fi password."
+    validations:
+      required: false
