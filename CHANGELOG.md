@@ -1,3 +1,5 @@
+**English** | [العربية](CHANGELOG.ar.md)
+
 # Changelog
 
 Changes to the ESP32 Smart Home design and its documents, newest first.
@@ -42,4 +44,4 @@ First published version of the design.
 - `README.md` and its Arabic version `README.ar.md`.
 - `CONTRIBUTING.md` and its Arabic version `CONTRIBUTING.ar.md`.
 - MIT licence.
-- This changelog.
+- This changelog and its Arabic version `CHANGELOG.ar.md`.

@@ -85,7 +85,7 @@
 | `docs/esp32-smart-home-bom.csv` | قائمة المكونات |
 | `docs/esp32-smart-home-schematic.pdf` | المخطط الكهربائي بصيغة PDF |
 | المجلد `esp32-smart-home-manufacturing` | ملفات Gerber وملف الثقوب (مع نسخة مضغوطة)، وملف مواضع المكونات، وقائمة مكونات التجميع |
-| [`CHANGELOG.md`](CHANGELOG.md) | سجل التغييرات على التصميم والوثائق (بالإنجليزية) |
+| [`CHANGELOG.ar.md`](CHANGELOG.ar.md) | سجل التغييرات على التصميم والوثائق |
 
 ## الفحوص التي أُجريت
 
